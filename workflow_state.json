@@ -1,0 +1,36 @@
+{
+  "agents": [
+    {
+      "agent_id": "699734ca953ca8351f0efe5b",
+      "name": "Feedback Interview Agent",
+      "type": "independent",
+      "model": "gpt-4o",
+      "provider": "OpenAI",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "capabilities": {
+        "image_output": false,
+        "voice": false,
+        "file_output": false
+      }
+    },
+    {
+      "agent_id": "699734cbb1d5fbf72e33cfec",
+      "name": "Feedback Summary Agent",
+      "type": "independent",
+      "model": "gpt-4o",
+      "provider": "OpenAI",
+      "temperature": 0.3,
+      "top_p": 1,
+      "capabilities": {
+        "image_output": false,
+        "voice": false,
+        "file_output": false
+      }
+    }
+  ],
+  "agent_ids": {
+    "feedback_interview_agent": "699734ca953ca8351f0efe5b",
+    "feedback_summary_agent": "699734cbb1d5fbf72e33cfec"
+  }
+}

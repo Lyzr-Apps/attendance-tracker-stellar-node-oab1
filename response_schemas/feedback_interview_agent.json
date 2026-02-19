@@ -1,0 +1,50 @@
+{
+  "agent_name": "Feedback Interview Agent",
+  "agent_id": "699734ca953ca8351f0efe5b",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "FeedbackInterviewResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "message": {
+            "type": "string",
+            "description": "The interviewer's current message, question, or follow-up"
+          },
+          "current_question_number": {
+            "type": "number",
+            "description": "The current question number being asked"
+          },
+          "total_questions": {
+            "type": "number",
+            "description": "Total number of questions in the template"
+          },
+          "interview_status": {
+            "type": "string",
+            "description": "Status of the interview: greeting, in_progress, follow_up, completed"
+          },
+          "key_points_so_far": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Key points noted from the conversation so far"
+          }
+        },
+        "required": [
+          "message",
+          "current_question_number",
+          "total_questions",
+          "interview_status",
+          "key_points_so_far"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

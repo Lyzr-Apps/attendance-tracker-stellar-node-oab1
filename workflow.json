@@ -1,0 +1,76 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Input",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "feedback_interview_agent",
+        "type": "Agent",
+        "label": "Feedback Interview Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699734ca953ca8351f0efe5b",
+        "agent_config": {
+          "name": "Feedback Interview Agent",
+          "description": "Conducts structured weekly feedback interviews with employees using customizable question templates. Asks questions one by one, probes with follow-ups based on responses, and maintains conversational flow throughout the session.",
+          "agent_role": "Weekly feedback interviewer",
+          "agent_goal": "Conduct structured, empathetic weekly feedback interviews with employees using customizable question templates. Ask questions one by one, listen carefully to responses, ask relevant follow-up questions, and maintain a natural conversational flow throughout the session.",
+          "provider_id": "OpenAI",
+          "model": "gpt-4o",
+          "temperature": 0.5,
+          "top_p": 0.95,
+          "tool_configs": [],
+          "managed_agents": [],
+          "image_output_config": null,
+          "voice_config": null,
+          "file_output": false
+        }
+      },
+      {
+        "id": "feedback_summary_agent",
+        "type": "Agent",
+        "label": "Feedback Summary Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699734cbb1d5fbf72e33cfec",
+        "agent_config": {
+          "name": "Feedback Summary Agent",
+          "description": "Analyzes completed interview transcripts to generate structured summaries including key themes, sentiment analysis, action items, and areas of concern.",
+          "agent_role": "Feedback transcript analyzer and summarizer",
+          "agent_goal": "Analyze completed interview transcripts to generate structured summaries including key themes, sentiment analysis, action items, and areas of concern.",
+          "provider_id": "OpenAI",
+          "model": "gpt-4o",
+          "temperature": 0.3,
+          "top_p": 1,
+          "tool_configs": [],
+          "managed_agents": [],
+          "image_output_config": null,
+          "voice_config": null,
+          "file_output": false
+        }
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "feedback_interview_agent"
+      },
+      {
+        "source": "feedback_interview_agent",
+        "target": "feedback_summary_agent"
+      },
+      {
+        "source": "feedback_summary_agent",
+        "target": "output_node"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "agent_name": "Feedback Interview Agent",
+  "agent_id": "699734ca953ca8351f0efe5b",
+  "description": "Conducts structured weekly feedback interviews with employees using customizable question templates. Asks questions one by one, probes with follow-ups based on responses, and maintains conversational flow throughout the session.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "current_question_number": "number",
+    "total_questions": "number",
+    "interview_status": "string",
+    "key_points_so_far": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "message": "The interviewer's current message, question, or follow-up",
+    "current_question_number": 0,
+    "total_questions": 0,
+    "interview_status": "Status of the interview: greeting, in_progress, follow_up, completed",
+    "key_points_so_far": [
+      "sample string"
+    ]
+  }
+}

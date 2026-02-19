@@ -1,0 +1,77 @@
+{
+  "agent_name": "Feedback Summary Agent",
+  "agent_id": "699734cbb1d5fbf72e33cfec",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "FeedbackSummaryResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "executive_summary": {
+            "type": "string",
+            "description": "2-3 sentence executive summary of the interview"
+          },
+          "overall_sentiment": {
+            "type": "string",
+            "description": "Overall sentiment: positive, mostly_positive, neutral, mostly_negative, negative"
+          },
+          "sentiment_score": {
+            "type": "number",
+            "description": "Sentiment score from 1 (very negative) to 10 (very positive)"
+          },
+          "key_themes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "List of key themes discussed"
+          },
+          "action_items": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Specific actionable items extracted from the interview"
+          },
+          "areas_of_concern": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Areas that need attention or follow-up"
+          },
+          "positive_highlights": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Positive points and strengths mentioned"
+          },
+          "recommendations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Recommendations based on the feedback analysis"
+          }
+        },
+        "required": [
+          "executive_summary",
+          "overall_sentiment",
+          "sentiment_score",
+          "key_themes",
+          "action_items",
+          "areas_of_concern",
+          "positive_highlights",
+          "recommendations"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "agent_name": "Feedback Summary Agent",
+  "agent_id": "699734cbb1d5fbf72e33cfec",
+  "description": "Analyzes completed interview transcripts to generate structured summaries including key themes, sentiment analysis, action items, and areas of concern.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "overall_sentiment": "string",
+    "sentiment_score": "number",
+    "key_themes": [
+      "string"
+    ],
+    "action_items": [
+      "string"
+    ],
+    "areas_of_concern": [
+      "string"
+    ],
+    "positive_highlights": [
+      "string"
+    ],
+    "recommendations": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "executive_summary": "2-3 sentence executive summary of the interview",
+    "overall_sentiment": "Overall sentiment: positive, mostly_positive, neutral, mostly_negative, negative",
+    "sentiment_score": 0,
+    "key_themes": [
+      "sample string"
+    ],
+    "action_items": [
+      "sample string"
+    ],
+    "areas_of_concern": [
+      "sample string"
+    ],
+    "positive_highlights": [
+      "sample string"
+    ],
+    "recommendations": [
+      "sample string"
+    ]
+  }
+}
